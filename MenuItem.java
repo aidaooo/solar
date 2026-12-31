@@ -12,7 +12,7 @@ public class MenuItem {
    }
 
    public void setItemName(String itemName) {
-      if (itemName == null && itemName.trim().isEmpty()) {
+      if (itemName == null || itemName.trim().isEmpty()) {
         throw new IllegalArgumentException("Item name cannot be empty.");
       } 
       this.itemName = itemName.trim();
